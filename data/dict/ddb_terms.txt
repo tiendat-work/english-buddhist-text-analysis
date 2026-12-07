@@ -1,0 +1,27 @@
+# Buddhist terminology to filter out of character n-gram markers (Phase 2).
+# One term per line; '#' comments ignored. Any n-gram that is a substring of, or
+# equal to, a listed term is treated as topic noise (not a style fingerprint) and
+# dropped when NGRAM.filter_ddb is on.
+#
+# TODO(P2): This is a small seed list. Replace/extend with an export from the
+# Digital Dictionary of Buddhism (DDB, http://www.buddhism-dict.net) headwords,
+# or a CBETA term list. Keep an unfiltered run too (plan: compare with/without).
+菩薩
+如來
+世尊
+比丘
+涅槃
+般若
+波羅蜜
+阿羅漢
+須菩提
+舍利弗
+眾生
+法身
+三昧
+菩提
+佛陀
+沙門
+善男子
+善女人
+阿耨多羅三藐三菩提

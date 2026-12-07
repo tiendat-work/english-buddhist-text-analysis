@@ -1,0 +1,37 @@
+{
+  "_comment": "Phase-3 replication of Radich (2019), 'Was the Mahaparinirvana-sutra 大般涅槃經 T7 Translated by Faxian?', Hualin IJBS 2.1:229-279. Radich argues via TACL n-gram markers that T7 is NOT by Faxian but should be reascribed to Guṇabhadra 求那跋陀羅. We test whether our char-n-gram + Burrows' Delta pipeline places T7 closer to Guṇabhadra's corpus than to Faxian's. Reference corpora are exactly Radich's: Faxian={T376,T745,T1425,T2085}, Guṇabhadra={T99,T120,T189,T271,T462,T670}. Labels are data/clean stems. ground_truth for T0007 encodes Radich's conclusion (求那跋陀羅); radich_attribution records the same as the target to check against.",
+  "case_name": "T7 大般涅槃經 — Faxian vs Guṇabhadra (Radich 2019)",
+  "reference": "Radich, M. (2019). Hualin International Journal of Buddhist Studies 2.1: 229-279.",
+  "candidate_docs": [
+    "T0007_法顯",
+    "T0376_法顯", "T0745_法顯", "T1425_佛陀跋陀羅共法顯", "T2085_法顯記",
+    "T0099_求那跋陀羅", "T0120_求那跋陀羅", "T0189_求那跋陀羅",
+    "T0271_求那跋陀羅", "T0462_求那跋陀羅", "T0670_求那跋陀羅"
+  ],
+  "ground_truth": {
+    "T0007_法顯": "求那跋陀羅",
+    "T0376_法顯": "法顯",
+    "T0745_法顯": "法顯",
+    "T1425_佛陀跋陀羅共法顯": "法顯",
+    "T2085_法顯記": "法顯",
+    "T0099_求那跋陀羅": "求那跋陀羅",
+    "T0120_求那跋陀羅": "求那跋陀羅",
+    "T0189_求那跋陀羅": "求那跋陀羅",
+    "T0271_求那跋陀羅": "求那跋陀羅",
+    "T0462_求那跋陀羅": "求那跋陀羅",
+    "T0670_求那跋陀羅": "求那跋陀羅"
+  },
+  "radich_attribution": {
+    "T0007_法顯": "求那跋陀羅"
+  },
+  "features": {
+    "_comment": "STYLE features (MFW + 33 function words), topic-independent. Raw char n-grams (use_ngram) are topic-confounded here: T0007 and Faxian's T0376 are the SAME Nirvana sutra, so content n-grams wrongly pull T0007 to Faxian. Radich's TACL filters shared-content markers; our equivalent is to attribute on style features.",
+    "use_ngram": false,
+    "use_mfw": true,
+    "use_xuzi": true
+  },
+  "acceptance": {
+    "min_accuracy": 0.7,
+    "note": "Headline test: T0007 must be attributed to 求那跋陀羅 (Guṇabhadra), matching Radich, not 法顯 (the Taisho ascription). Reference docs should mostly self-attribute. Pre-registered before running."
+  }
+}

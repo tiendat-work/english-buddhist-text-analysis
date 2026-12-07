@@ -1,0 +1,49 @@
+# Function words (虚词/虛字 xūzì) for translator-fingerprint frequency (Phase 2).
+# One character per line; '#' comments ignored.
+#
+# SOURCE (verified 2026-08-28): Bingenheimer, Hung & Hsieh (2017), "Stylometric
+# Analysis of Chinese Buddhist texts", J. of the Japanese Assoc. for Digital
+# Humanities 2(1):1-24, DOI 10.17928/jjadh.2.1_1. They start from 228 particles
+# (adapted from Wang 2007), rank by inter-textual variance, and arrive at a final
+# list of **33 characters** used as particles (their frequency/variance table).
+# NOTE: the project plan said "23 hư từ" — that count is inaccurate; the paper's
+# final set is 33. This file reproduces those 33, ordered by descending variance.
+#
+# CAVEAT (matches paper §4.1 and our DDB step): several of these also occur inside
+# doctrinal terms/names (e.g. 如 in 如來, 無 in 無常). Bingenheimer filter such
+# instances out. Our xuzi counter here is a raw substring count; for a faithful
+# replication, count a character as a particle only when NOT part of a listed
+# compound (future refinement — see data/dict/ddb_terms.txt).
+其
+彼
+諸
+所
+於
+而
+如
+或
+以
+無
+者
+說
+爾
+故
+時
+曰
+是
+此
+一
+為
+常
+已
+亦
+當
+謂
+猶
+不
+之
+言
+及
+由
+若
+又

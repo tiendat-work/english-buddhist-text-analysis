@@ -1,0 +1,93 @@
+[
+  {
+    "size": 3000,
+    "offset": 0,
+    "target_chunks": 6,
+    "target_coverage": 0.8746780698770591,
+    "t5_chunks": 7,
+    "chi_chunks": {
+      "T0225_支謙": 13,
+      "T0474_支謙": 8
+    },
+    "excluded_short_candidates": [],
+    "baseline_gap": 0.28247069930176516,
+    "observed_gap": 0.26658188109232483,
+    "target_wins": 6,
+    "nearest_t5": 4,
+    "bootstrap_ci_low": 0.15341139031689546,
+    "bootstrap_ci_high": 0.37968042683812536,
+    "bootstrap_fraction_nonpositive": 0.0,
+    "n_resamples": 2000,
+    "seed": 2026
+  },
+  {
+    "size": 3000,
+    "offset": 1500,
+    "target_chunks": 6,
+    "target_coverage": 0.8746780698770591,
+    "t5_chunks": 6,
+    "chi_chunks": {
+      "T0225_支謙": 13,
+      "T0474_支謙": 7
+    },
+    "excluded_short_candidates": [
+      "T0745_法顯"
+    ],
+    "baseline_gap": 0.28247069930176516,
+    "observed_gap": 0.25633870677681436,
+    "target_wins": 6,
+    "nearest_t5": 4,
+    "bootstrap_ci_low": 0.1305490509073098,
+    "bootstrap_ci_high": 0.3842448033218558,
+    "bootstrap_fraction_nonpositive": 0.0,
+    "n_resamples": 2000,
+    "seed": 2026
+  },
+  {
+    "size": 5000,
+    "offset": 0,
+    "target_chunks": 4,
+    "target_coverage": 0.9718645220856212,
+    "t5_chunks": 4,
+    "chi_chunks": {
+      "T0225_支謙": 8,
+      "T0474_支謙": 4
+    },
+    "excluded_short_candidates": [
+      "T0745_法顯"
+    ],
+    "baseline_gap": 0.28247069930176516,
+    "observed_gap": 0.28584061839743535,
+    "target_wins": 4,
+    "nearest_t5": 4,
+    "bootstrap_ci_low": 0.13648207822547723,
+    "bootstrap_ci_high": 0.43075830401586274,
+    "bootstrap_fraction_nonpositive": 0.0,
+    "n_resamples": 2000,
+    "seed": 2026
+  },
+  {
+    "size": 5000,
+    "offset": 2500,
+    "target_chunks": 3,
+    "target_coverage": 0.728898391564216,
+    "t5_chunks": 3,
+    "chi_chunks": {
+      "T0225_支謙": 7,
+      "T0474_支謙": 4
+    },
+    "excluded_short_candidates": [
+      "T0235_鳩摩羅什",
+      "T0745_法顯"
+    ],
+    "baseline_gap": 0.28247069930176516,
+    "observed_gap": 0.21566781443345662,
+    "target_wins": 3,
+    "nearest_t5": 2,
+    "bootstrap_ci_low": 0.08808028996014937,
+    "bootstrap_ci_high": 0.3719889880429125,
+    "bootstrap_fraction_nonpositive": 0.0005,
+    "n_resamples": 2000,
+    "seed": 2026
+  }
+]
