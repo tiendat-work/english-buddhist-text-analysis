@@ -5,12 +5,8 @@ __pycache__/
 .pytest_cache/
 *.egg-info/
 
-data/raw/
-data/clean/
-!data/dict/
-!data/gold/
-
-# Publish derived results and figures, not the source corpus.
+# Publish the 22 CBETA TEI source files, cleaned corpus and derived results.
+# CBETA materials retain their own non-commercial attribution terms; see DATA_LICENSE.md.
 
 models/
 .cache/

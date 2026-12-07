@@ -140,10 +140,10 @@ python -m src.replication.run_replication        # -> results/replication_predic
 python -m src.replication.compare_with_radich    # -> replication_report.md, replication_metrics.csv (PASS/FAIL)
 ```
 
-Repo công khai chứa các kết quả trong `results/`, nhưng không kèm XML nguồn trong
-`data/raw/` hoặc bản làm sạch trong `data/clean/`. Muốn tái lập toàn bộ, tải XML
-TEI tương ứng với 22 mã T trong bảng Corpus từ CBETA vào `data/raw/`, rồi chạy
-pipeline từ bước 1. Các bài kiểm thử dùng dữ liệu mẫu riêng và không cần tải corpus.
+Repo công khai kèm 22 XML nguồn trong `data/raw/`, 22 văn bản đã làm sạch trong
+`data/clean/` và kết quả trong `results/`. Có thể chạy lại pipeline để kiểm tra.
+Văn bản CBETA và bản làm sạch chịu điều kiện ghi công, phi thương mại, chia sẻ
+tương tự; xem `DATA_LICENSE.md` trước khi sử dụng hay phân phối lại.
 Lưu ý `build_corpus` sẽ xoá các file `.txt` cũ trong
 `data/clean/` trước khi ghi lại.
 
@@ -214,7 +214,8 @@ python docs/build_report_docx.py . docs/Bao_cao_ket_luan_so_sanh.docx
 ## Nguồn dữ liệu và tài liệu tham khảo chính
 
 - CBETA (Chinese Buddhist Electronic Text Association): văn bản Đại Chính tạng dạng
-  XML TEI.
+  XML TEI. Nguồn: https://github.com/cbeta-org/xml-p5 ; điều kiện sử dụng:
+  https://cbeta.org/en/copyright (xem thêm `DATA_LICENSE.md`).
 - Radich, M. (2019). "Was the Mahāparinirvāṇa-sūtra 大般涅槃經 T7 Translated by
   Faxian?" Hualin International Journal of Buddhist Studies 2.1: 229–279.
 - Danh mục đầy đủ có trong `docs/Bao_cao_ket_luan_so_sanh.docx`.
